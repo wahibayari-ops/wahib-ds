@@ -1,0 +1,17 @@
+# Dépendances et fichiers générés
+node_modules/
+target/
+dist/
+.angular/
+out-tsc/
+coverage/
+
+# Éditeurs et système
+.vscode/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Journaux
+*.log

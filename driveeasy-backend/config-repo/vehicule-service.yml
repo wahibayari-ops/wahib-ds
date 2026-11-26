@@ -1,0 +1,8 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: vehicule-service
+driveeasy:
+  reservation:
+    default-vehicle-statuts: "DISPONIBLE"
